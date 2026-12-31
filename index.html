@@ -712,62 +712,10 @@
 
   <script>
     /* ========================================================================
-       1. 15 BUILT-IN SVG ILLUSTRATIONS (5 R1 + 5 R2 + 5 R3) — UNIVERSAL PACK
+       1. 15 BUILT-IN SVG ILLUSTRATIONS (5 R1 + 5 R2 + 5 R3)
        ======================================================================== */
     const SVG_ASSETS = {
-      // --- Round 1: Угадай по минимализму (Кино и сказки) ---
-      titanic: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
-        <rect width="400" height="240" fill="#071a2e"/>
-        <circle cx="330" cy="48" r="22" fill="#fef9c3" opacity="0.85"/>
-        <!-- Iceberg -->
-        <polygon points="245,165 288,72 325,112 355,165" fill="#bae6fd" stroke="#e0f2fe" stroke-width="2"/>
-        <polygon points="245,165 355,165 340,228 265,222" fill="#0284c7" opacity="0.45"/>
-        <!-- Ship bow -->
-        <polygon points="35,165 195,165 225,132 55,132" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
-        <rect x="68" y="106" width="120" height="26" fill="#f8fafc"/>
-        <rect x="82" y="76" width="14" height="30" fill="#f59e0b"/><rect x="82" y="76" width="14" height="8" fill="#0f172a"/>
-        <rect x="112" y="76" width="14" height="30" fill="#f59e0b"/><rect x="112" y="76" width="14" height="8" fill="#0f172a"/>
-        <rect x="142" y="76" width="14" height="30" fill="#f59e0b"/><rect x="142" y="76" width="14" height="8" fill="#0f172a"/>
-        <!-- Ocean -->
-        <path d="M 0 165 Q 100 155 200 165 T 400 165 L 400 240 L 0 240 Z" fill="#0369a1" opacity="0.72"/>
-      </svg>`,
-
-      harrypotter: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
-        <rect width="400" height="240" fill="#1e1b4b"/>
-        <!-- Lightning scar -->
-        <polygon points="205,28 188,62 204,62 192,92 222,52 204,52" fill="#facc15"/>
-        <!-- Round glasses -->
-        <g stroke="#e2e8f0" stroke-width="6" fill="rgba(255,255,255,0.08)">
-          <circle cx="152" cy="128" r="34"/>
-          <circle cx="248" cy="128" r="34"/>
-          <path d="M 186 128 Q 200 118 214 128" fill="none"/>
-        </g>
-        <!-- Scarf -->
-        <rect x="110" y="182" width="180" height="26" rx="8" fill="#991b1b"/>
-        <rect x="140" y="182" width="18" height="26" fill="#facc15"/>
-        <rect x="190" y="182" width="18" height="26" fill="#facc15"/>
-        <rect x="240" y="182" width="18" height="26" fill="#facc15"/>
-      </svg>`,
-
-      lionking: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
-        <defs><linearGradient id="savanna" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#9a3412"/><stop offset="65%" stop-color="#f97316"/><stop offset="100%" stop-color="#fde047"/></linearGradient></defs>
-        <rect width="400" height="240" fill="url(#savanna)"/>
-        <circle cx="200" cy="145" r="78" fill="#fef08a" opacity="0.85"/>
-        <!-- Pride Rock -->
-        <polygon points="0,240 0,140 165,126 198,136 120,175 140,240" fill="#1c1917"/>
-        <!-- Silhouette holding cub -->
-        <g fill="#0c0a09">
-          <circle cx="164" cy="112" r="7"/>
-          <path d="M 155 128 L 160 118 L 175 110 L 184 102"/>
-          <ellipse cx="188" cy="100" rx="8" ry="5"/>
-        </g>
-        <!-- Acacia tree -->
-        <g fill="#1c1917">
-          <rect x="312" y="175" width="7" height="65"/>
-          <ellipse cx="315" cy="172" rx="44" ry="12"/>
-        </g>
-      </svg>`,
-
+      // --- Round 1: Кино по минимализму ---
       matrix: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
         <rect width="400" height="240" fill="#040b06"/>
         <g fill="#00ff41" font-family="monospace" font-size="14" opacity="0.38">
@@ -785,304 +733,310 @@
         </g>
       </svg>`,
 
-      homealone: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
-        <rect width="400" height="240" fill="#0f2942"/>
-        <!-- Snowy house -->
-        <polygon points="80,105 200,32 320,105" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
-        <rect x="105" y="105" width="190" height="105" fill="#991b1b" stroke="#fecaca" stroke-width="2"/>
-        <rect x="130" y="128" width="38" height="38" fill="#fef08a" stroke="#78350f" stroke-width="3"/>
-        <rect x="232" y="128" width="38" height="38" fill="#fef08a" stroke="#78350f" stroke-width="3"/>
-        <rect x="182" y="152" width="36" height="58" fill="#451a03"/>
-        <!-- Surprised face in window -->
-        <circle cx="200" cy="122" r="22" fill="#fed7aa" stroke="#0f172a" stroke-width="2"/>
-        <circle cx="192" cy="117" r="3" fill="#0f172a"/><circle cx="208" cy="117" r="3" fill="#0f172a"/>
-        <ellipse cx="200" cy="131" rx="6" ry="9" fill="#0f172a"/>
-        <!-- Hands on cheeks -->
-        <ellipse cx="176" cy="126" rx="6" ry="12" fill="#fdba74" stroke="#0f172a" stroke-width="1.5"/>
-        <ellipse cx="224" cy="126" rx="6" ry="12" fill="#fdba74" stroke="#0f172a" stroke-width="1.5"/>
+      interstellar: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+        <defs><radialGradient id="gH" cx="50%" cy="50%" r="50%"><stop offset="35%" stop-color="#fde68a" stop-opacity="0.9"/><stop offset="65%" stop-color="#f59e0b" stop-opacity="0.35"/><stop offset="100%" stop-color="#020617" stop-opacity="0"/></radialGradient></defs>
+        <rect width="400" height="240" fill="#02040d"/>
+        <ellipse cx="200" cy="120" rx="145" ry="75" fill="url(#gH)"/>
+        <ellipse cx="200" cy="120" rx="155" ry="18" fill="none" stroke="#fef08a" stroke-width="7"/>
+        <circle cx="200" cy="120" r="46" fill="#000" stroke="#fbbf24" stroke-width="3"/>
+        <path d="M 45 120 Q 200 144 355 120" fill="none" stroke="#fef9c3" stroke-width="5"/>
+        <g transform="translate(88,162) rotate(-18)"><circle r="9" fill="none" stroke="#e2e8f0" stroke-width="2.2" stroke-dasharray="3 1.5"/><circle r="2" fill="#e2e8f0"/></g>
       </svg>`,
 
-      // --- Round 2: Ребусы и пиктограммы (Фразеологизмы) ---
-      rebus_cat_bag: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
-        <rect width="400" height="240" fill="#1e1b4b"/>
-        <!-- Sack -->
-        <path d="M 135 205 Q 115 150 155 105 L 245 105 Q 285 150 265 205 Z" fill="#b45309" stroke="#fde68a" stroke-width="3"/>
-        <rect x="158" y="96" width="84" height="14" rx="6" fill="#f59e0b"/>
-        <!-- Cat head peeking -->
-        <circle cx="200" cy="72" r="28" fill="#e2e8f0"/>
-        <polygon points="176,58 172,32 194,48" fill="#e2e8f0"/><polygon points="224,58 228,32 206,48" fill="#e2e8f0"/>
-        <circle cx="190" cy="70" r="4" fill="#0f172a"/><circle cx="210" cy="70" r="4" fill="#0f172a"/>
-        <polygon points="196,78 204,78 200,83" fill="#f43f5e"/>
-        <text x="200" y="168" fill="#fef08a" font-size="36" font-weight="900" text-anchor="middle">?</text>
+      lotr: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+        <rect width="400" height="240" fill="#0f0704"/>
+        <defs><radialGradient id="fireGlow" cx="50%" cy="50%" r="50%"><stop offset="30%" stop-color="#f97316" stop-opacity="0.65"/><stop offset="100%" stop-color="#0f0704" stop-opacity="0"/></radialGradient></defs>
+        <circle cx="200" cy="120" r="105" fill="url(#fireGlow)"/>
+        <circle cx="200" cy="120" r="64" fill="none" stroke="#facc15" stroke-width="18"/>
+        <circle cx="200" cy="120" r="64" fill="none" stroke="#fef08a" stroke-width="3" stroke-dasharray="14 6 4 6"/>
+        <path d="M 110 215 L 175 150 L 200 170 L 225 142 L 290 215 Z" fill="#1c0d07" opacity="0.88"/>
       </svg>`,
 
-      rebus_elephant_fly: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+      breakingbad: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+        <rect width="400" height="240" fill="#d9a404"/>
+        <g transform="translate(200,68)"><ellipse cy="18" rx="66" ry="12" fill="#0f172a"/><path d="M -42 16 L -34 -22 Q 0 -30 34 -22 L 42 16 Z" fill="#0f172a"/><rect x="-39" y="5" width="78" height="6" fill="#334155"/></g>
+        <g transform="translate(200,108)" stroke="#0f172a" stroke-width="4" fill="rgba(15,23,42,0.18)"><rect x="-44" y="-12" width="36" height="22" rx="4"/><rect x="8" y="-12" width="36" height="22" rx="4"/><line x1="-8" y1="-3" x2="8" y2="-3"/></g>
+        <g transform="translate(55,146)"><rect width="60" height="60" rx="4" fill="#14532d" stroke="#86efac" stroke-width="2.5"/><text x="8" y="19" fill="#bbf7d0" font-size="13" font-weight="bold">35</text><text x="30" y="45" fill="#fff" font-size="22" font-weight="900" text-anchor="middle">?</text></g>
+        <g transform="translate(128,146)"><rect width="60" height="60" rx="4" fill="#14532d" stroke="#86efac" stroke-width="2.5"/><text x="8" y="19" fill="#bbf7d0" font-size="13" font-weight="bold">56</text><text x="30" y="45" fill="#fff" font-size="22" font-weight="900" text-anchor="middle">?</text></g>
+        <g transform="translate(295,144)"><path d="M 16 0 L 34 0 L 34 22 L 52 60 Q 54 64 48 64 L 2 64 Q -4 64 -2 60 L 16 22 Z" fill="rgba(255,255,255,0.22)" stroke="#0f172a" stroke-width="3"/><path d="M 8 42 L 42 42 L 50 60 L 0 60 Z" fill="#38bdf8"/></g>
+      </svg>`,
+
+      inception: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
         <rect width="400" height="240" fill="#0f172a"/>
-        <!-- Tiny fly on left -->
-        <g transform="translate(82,120)">
-          <ellipse cx="0" cy="0" rx="14" ry="9" fill="#94a3b8"/>
-          <ellipse cx="-6" cy="-12" rx="10" ry="5" fill="#e0f2fe" opacity="0.7" transform="rotate(-25)"/>
-          <ellipse cx="6" cy="-12" rx="10" ry="5" fill="#e0f2fe" opacity="0.7" transform="rotate(25)"/>
-        </g>
-        <!-- Arrow -->
-        <path d="M 122 120 L 178 120" stroke="#facc15" stroke-width="6" stroke-linecap="round"/>
-        <polygon points="186,120 170,108 170,132" fill="#facc15"/>
-        <!-- Big Elephant on right -->
-        <g transform="translate(270,126)" fill="#64748b" stroke="#cbd5e1" stroke-width="2.5">
-          <ellipse cx="0" cy="0" rx="58" ry="44"/>
-          <circle cx="-48" cy="-16" r="26"/>
-          <ellipse cx="-30" cy="-14" rx="18" ry="26" fill="#475569"/>
-          <path d="M -70 -10 Q -86 15 -72 34" fill="none" stroke="#94a3b8" stroke-width="10" stroke-linecap="round"/>
-          <rect x="-36" y="34" width="16" height="32" rx="4"/><rect x="20" y="34" width="16" height="32" rx="4"/>
-          <circle cx="-56" cy="-22" r="3.5" fill="#0f172a"/>
+        <g fill="#334155" stroke="#475569"><rect x="20" y="0" width="32" height="72"/><rect x="60" y="0" width="24" height="55"/><rect x="92" y="0" width="38" height="78"/><rect x="270" y="0" width="38" height="78"/><rect x="316" y="0" width="26" height="60"/><rect x="350" y="0" width="32" height="74"/></g>
+        <line x1="20" y1="204" x2="380" y2="204" stroke="#94a3b8" stroke-width="2" opacity="0.6"/>
+        <g transform="translate(200,148)">
+          <rect x="-4" y="-42" width="8" height="28" rx="3" fill="#cbd5e1"/>
+          <ellipse cy="-12" rx="36" ry="10" fill="#e2e8f0" stroke="#94a3b8"/>
+          <path d="M -36 -12 Q -22 28 0 56 Q 22 28 36 -12 Z" fill="#94a3b8"/>
+          <ellipse cy="2" rx="48" ry="8" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="10 8"/>
         </g>
       </svg>`,
 
-      rebus_two_hares: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
-        <rect width="400" height="240" fill="#064e3b"/>
-        <!-- Runner in center -->
-        <circle cx="200" cy="128" r="14" fill="#fde047"/>
-        <path d="M 200 144 L 200 182 M 200 156 L 175 144 M 200 156 L 225 144 M 200 182 L 182 212 M 200 182 L 218 212" stroke="#fde047" stroke-width="6" stroke-linecap="round"/>
-        <!-- Two arrows diverging -->
-        <path d="M 162 120 L 108 78" stroke="#f87171" stroke-width="4" stroke-dasharray="6 4"/>
-        <path d="M 238 120 L 292 78" stroke="#f87171" stroke-width="4" stroke-dasharray="6 4"/>
-        <!-- Hare 1 -->
-        <g transform="translate(82,66)" fill="#f8fafc">
-          <ellipse cx="0" cy="12" rx="20" ry="14"/><circle cx="-10" cy="0" r="11"/>
-          <ellipse cx="-14" cy="-22" rx="4" ry="14" transform="rotate(-12)"/><ellipse cx="-6" cy="-22" rx="4" ry="14" transform="rotate(8)"/>
-        </g>
-        <!-- Hare 2 -->
-        <g transform="translate(318,66)" fill="#f8fafc">
-          <ellipse cx="0" cy="12" rx="20" ry="14"/><circle cx="10" cy="0" r="11"/>
-          <ellipse cx="14" cy="-22" rx="4" ry="14" transform="rotate(12)"/><ellipse cx="6" cy="-22" rx="4" ry="14" transform="rotate(-8)"/>
-        </g>
-      </svg>`,
-
-      rebus_white_crow: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+      // --- Round 2: Схемы и Ребусы ---
+      basketball3pt: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
         <rect width="400" height="240" fill="#1e293b"/>
-        <line x1="20" y1="168" x2="380" y2="168" stroke="#64748b" stroke-width="4"/>
-        <!-- 4 Black crows -->
-        <g fill="#020617">
-          <g transform="translate(65,134)"><ellipse rx="18" ry="24"/><circle cx="6" cy="-28" r="12"/><polygon points="16,-30 30,-26 16,-22"/></g>
-          <g transform="translate(132,134)"><ellipse rx="18" ry="24"/><circle cx="6" cy="-28" r="12"/><polygon points="16,-30 30,-26 16,-22"/></g>
-          <g transform="translate(268,134)"><ellipse rx="18" ry="24"/><circle cx="-6" cy="-28" r="12"/><polygon points="-16,-30 -30,-26 -16,-22"/></g>
-          <g transform="translate(335,134)"><ellipse rx="18" ry="24"/><circle cx="-6" cy="-28" r="12"/><polygon points="-16,-30 -30,-26 -16,-22"/></g>
-        </g>
-        <!-- 1 White crow in center -->
-        <g transform="translate(200,130)" fill="#ffffff" stroke="#38bdf8" stroke-width="2">
-          <ellipse rx="20" ry="26"/><circle cx="0" cy="-30" r="13"/>
-          <polygon points="10,-32 26,-28 10,-24" fill="#f59e0b" stroke="none"/>
-          <circle cx="4" cy="-32" r="2.5" fill="#0f172a" stroke="none"/>
-        </g>
+        <rect x="20" y="16" width="360" height="208" fill="#b45309" opacity="0.32" stroke="#e2e8f0" stroke-width="2"/>
+        <rect x="150" y="16" width="100" height="104" fill="rgba(56,189,248,0.22)" stroke="#e2e8f0" stroke-width="2"/>
+        <circle cx="200" cy="120" r="36" fill="none" stroke="#e2e8f0" stroke-width="2"/>
+        <line x1="176" y1="32" x2="224" y2="32" stroke="#fff" stroke-width="3"/><circle cx="200" cy="40" r="7" fill="none" stroke="#f97316" stroke-width="2.5"/>
+        <path d="M 52 16 L 52 88 A 148 130 0 0 0 348 88 L 348 16" fill="none" stroke="#facc15" stroke-width="6"/>
+        <rect x="28" y="182" width="128" height="28" rx="6" fill="rgba(4,12,24,0.88)" stroke="#facc15"/><text x="92" y="201" fill="#fde047" font-size="13" font-weight="bold" text-anchor="middle">FIBA: 6,75 м</text>
+        <rect x="244" y="182" width="128" height="28" rx="6" fill="rgba(4,12,24,0.88)" stroke="#facc15"/><text x="308" y="201" fill="#fde047" font-size="13" font-weight="bold" text-anchor="middle">NBA: 7,24 м</text>
       </svg>`,
 
-      rebus_time_money: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+      xorGate: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
         <rect width="400" height="240" fill="#0f172a"/>
-        <!-- Clock -->
-        <g transform="translate(105,120)">
-          <circle r="54" fill="#1e293b" stroke="#38bdf8" stroke-width="5"/>
-          <line x1="0" y1="0" x2="0" y2="-32" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
-          <line x1="0" y1="0" x2="24" y2="12" stroke="#facc15" stroke-width="4" stroke-linecap="round"/>
-          <circle r="5" fill="#facc15"/>
+        <g transform="translate(22,68)" stroke="#38bdf8" stroke-width="3.5" fill="none" stroke-linecap="round">
+          <line x1="0" y1="28" x2="48" y2="28"/><line x1="0" y1="72" x2="48" y2="72"/>
+          <path d="M 38 10 Q 56 50 38 90"/>
+          <path d="M 48 10 Q 66 50 48 90 Q 108 90 138 50 Q 108 10 48 10 Z" fill="rgba(56,189,248,0.12)"/>
+          <line x1="138" y1="50" x2="175" y2="50"/>
         </g>
-        <!-- Equals sign -->
-        <rect x="182" y="106" width="36" height="8" rx="4" fill="#facc15"/>
-        <rect x="182" y="126" width="36" height="8" rx="4" fill="#facc15"/>
-        <!-- Coins / Banknote -->
-        <g transform="translate(295,120)">
-          <rect x="-54" y="-34" width="108" height="68" rx="10" fill="#16a34a" stroke="#86efac" stroke-width="4"/>
-          <circle r="20" fill="#15803d" stroke="#86efac" stroke-width="2.5"/>
-          <text x="0" y="9" fill="#fef08a" font-size="28" font-weight="900" text-anchor="middle">$</text>
-        </g>
-      </svg>`,
-
-      // --- Round 3: Силуэты и шедевры ---
-      eiffel: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
-        <defs><linearGradient id="paris" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1e1b4b"/><stop offset="100%" stop-color="#7c2d12"/></linearGradient></defs>
-        <rect width="400" height="240" fill="url(#paris)"/>
-        <g fill="#0f172a" stroke="#f59e0b" stroke-width="1.5">
-          <polygon points="196,20 204,20 214,105 186,105"/>
-          <polygon points="184,105 216,105 236,162 164,162"/>
-          <path d="M 164 162 L 236 162 L 268 225 L 234 225 Q 200 175 166 225 L 132 225 Z"/>
-          <rect x="176" y="102" width="48" height="8" rx="2"/><rect x="152" y="158" width="96" height="9" rx="2"/>
+        <text x="16" y="92" fill="#e2e8f0" font-size="16" font-weight="bold">A</text><text x="16" y="136" fill="#e2e8f0" font-size="16" font-weight="bold">B</text><text x="204" y="123" fill="#fde047" font-size="18" font-weight="bold">Q</text>
+        <g transform="translate(240,42)" font-family="monospace" font-size="16">
+          <rect width="136" height="156" rx="8" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+          <line x1="0" y1="34" x2="136" y2="34" stroke="#475569" stroke-width="2"/>
+          <text x="22" y="23" fill="#94a3b8" text-anchor="middle">A</text><text x="68" y="23" fill="#94a3b8" text-anchor="middle">B</text><text x="113" y="23" fill="#fde047" text-anchor="middle">Q</text>
+          <text x="22" y="60" fill="#fff" text-anchor="middle">0</text><text x="68" y="60" fill="#fff" text-anchor="middle">0</text><text x="113" y="60" fill="#94a3b8" text-anchor="middle">0</text>
+          <text x="22" y="90" fill="#fff" text-anchor="middle">0</text><text x="68" y="90" fill="#fff" text-anchor="middle">1</text><text x="113" y="90" fill="#4ade80" text-anchor="middle" font-weight="bold">1</text>
+          <text x="22" y="120" fill="#fff" text-anchor="middle">1</text><text x="68" y="120" fill="#fff" text-anchor="middle">0</text><text x="113" y="120" fill="#4ade80" text-anchor="middle" font-weight="bold">1</text>
+          <text x="22" y="148" fill="#fff" text-anchor="middle">1</text><text x="68" y="148" fill="#fff" text-anchor="middle">1</text><text x="113" y="148" fill="#94a3b8" text-anchor="middle">0</text>
         </g>
       </svg>`,
 
-      colosseum: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
-        <rect width="400" height="240" fill="#1c1917"/>
-        <circle cx="320" cy="52" r="24" fill="#fbbf24" opacity="0.75"/>
-        <path d="M 60 205 L 60 72 Q 150 56 230 72 L 230 112 L 340 112 L 340 205 Z" fill="#d97706" stroke="#fde68a" stroke-width="2"/>
-        <!-- Arches -->
-        <g fill="#1c1917">
-          <rect x="80" y="92" width="22" height="30" rx="11"/><rect x="118" y="92" width="22" height="30" rx="11"/>
-          <rect x="156" y="92" width="22" height="30" rx="11"/><rect x="194" y="92" width="22" height="30" rx="11"/>
-          <rect x="80" y="142" width="22" height="36" rx="11"/><rect x="118" y="142" width="22" height="36" rx="11"/>
-          <rect x="156" y="142" width="22" height="36" rx="11"/><rect x="194" y="142" width="22" height="36" rx="11"/>
-          <rect x="242" y="142" width="22" height="36" rx="11"/><rect x="280" y="142" width="22" height="36" rx="11"/>
+      volleyballZones: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+        <rect width="400" height="240" fill="#0f172a"/>
+        <rect x="65" y="34" width="270" height="184" fill="#d97706" opacity="0.35" stroke="#fff" stroke-width="3"/>
+        <line x1="50" y1="34" x2="350" y2="34" stroke="#38bdf8" stroke-width="6" stroke-dasharray="10 6"/>
+        <text x="200" y="22" fill="#7dd3fc" font-size="13" font-weight="bold" text-anchor="middle">СЕТКА</text>
+        <line x1="65" y1="104" x2="335" y2="104" stroke="#fff" stroke-width="2" stroke-dasharray="6 4"/>
+        <g font-weight="900" font-size="21" text-anchor="middle">
+          <circle cx="115" cy="70" r="18" fill="#1e293b" stroke="#fde047" stroke-width="2"/><text x="115" y="77" fill="#fde047">4</text>
+          <circle cx="200" cy="70" r="18" fill="#1e293b" stroke="#fde047" stroke-width="2"/><text x="200" y="77" fill="#fde047">3</text>
+          <circle cx="285" cy="70" r="18" fill="#1e293b" stroke="#fde047" stroke-width="2"/><text x="285" y="77" fill="#fde047">2</text>
+          <circle cx="115" cy="172" r="18" fill="#1e293b" stroke="#fde047" stroke-width="2"/><text x="115" y="179" fill="#fde047">5</text>
+          <circle cx="200" cy="172" r="18" fill="#1e293b" stroke="#fde047" stroke-width="2"/><text x="200" y="179" fill="#fde047">6</text>
+          <circle cx="285" cy="172" r="18" fill="#1e293b" stroke="#fde047" stroke-width="2"/><text x="285" y="179" fill="#fde047">1</text>
+        </g>
+        <circle cx="200" cy="122" r="19" fill="#0284c7" stroke="#fff" stroke-width="2"/><text x="200" y="129" fill="#fff" font-size="22" font-weight="900" text-anchor="middle">?</text>
+      </svg>`,
+
+      resistors: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+        <rect width="400" height="240" fill="#0f172a"/>
+        <g stroke="#38bdf8" stroke-width="3" fill="none">
+          <line x1="30" y1="120" x2="110" y2="120"/><line x1="110" y1="65" x2="110" y2="175"/>
+          <line x1="110" y1="65" x2="155" y2="65"/><line x1="245" y1="65" x2="290" y2="65"/>
+          <line x1="110" y1="175" x2="155" y2="175"/><line x1="245" y1="175" x2="290" y2="175"/>
+          <line x1="290" y1="65" x2="290" y2="175"/><line x1="290" y1="120" x2="370" y2="120"/>
+        </g>
+        <rect x="155" y="48" width="90" height="34" rx="4" fill="#1e293b" stroke="#facc15" stroke-width="3"/>
+        <text x="200" y="70" fill="#fde047" font-size="16" font-weight="bold" text-anchor="middle">10 Ом</text>
+        <rect x="155" y="158" width="90" height="34" rx="4" fill="#1e293b" stroke="#facc15" stroke-width="3"/>
+        <text x="200" y="180" fill="#fde047" font-size="16" font-weight="bold" text-anchor="middle">10 Ом</text>
+        <text x="200" y="126" fill="#94a3b8" font-size="15" font-weight="bold" text-anchor="middle">R общ = ?</text>
+      </svg>`,
+
+      bridges: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+        <rect width="400" height="240" fill="#0c4a6e"/>
+        <path d="M 0 0 L 400 0 L 400 58 Q 200 72 0 58 Z" fill="#3f6212"/>
+        <path d="M 0 240 L 400 240 L 400 182 Q 200 168 0 182 Z" fill="#3f6212"/>
+        <ellipse cx="145" cy="120" rx="68" ry="34" fill="#4d7c0f" stroke="#a3e635" stroke-width="1.5"/>
+        <path d="M 275 120 Q 320 92 400 92 L 400 148 Q 320 148 275 120 Z" fill="#4d7c0f" stroke="#a3e635" stroke-width="1.5"/>
+        <g fill="#f59e0b" stroke="#fef08a" stroke-width="2">
+          <rect x="106" y="48" width="18" height="44" rx="3"/><rect x="164" y="48" width="18" height="44" rx="3"/>
+          <rect x="106" y="148" width="18" height="44" rx="3"/><rect x="164" y="148" width="18" height="44" rx="3"/>
+          <rect x="206" y="111" width="76" height="18" rx="3"/>
+          <rect x="318" y="48" width="18" height="48" rx="3"/><rect x="318" y="144" width="18" height="48" rx="3"/>
+        </g>
+        <rect x="148" y="200" width="104" height="26" rx="13" fill="rgba(4,12,24,0.88)" stroke="#f5c542"/>
+        <text x="200" y="218" fill="#fde047" font-size="14" font-weight="bold" text-anchor="middle">1736 год</text>
+      </svg>`,
+
+      // --- Round 3: Визуальные загадки PRO ---
+      portal: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+        <rect width="400" height="240" fill="#cbd5e1"/>
+        <ellipse cx="95" cy="120" rx="22" ry="54" fill="#0ea5e9" stroke="#38bdf8" stroke-width="5"/><ellipse cx="95" cy="120" rx="14" ry="44" fill="#0f172a"/>
+        <ellipse cx="305" cy="120" rx="22" ry="54" fill="#f97316" stroke="#fb923c" stroke-width="5"/><ellipse cx="305" cy="120" rx="14" ry="44" fill="#0f172a"/>
+        <g stroke="#0f172a" stroke-width="5" stroke-linecap="round" fill="none">
+          <circle cx="145" cy="94" r="10" fill="#0f172a"/><line x1="138" y1="106" x2="115" y2="132"/><line x1="130" y1="115" x2="152" y2="118"/>
+          <circle cx="272" cy="94" r="10" fill="#0f172a"/><line x1="278" y1="106" x2="298" y2="126"/>
+        </g>
+        <g transform="translate(345,192)"><rect y="14" width="32" height="16" fill="#5c3a21"/><rect y="10" width="32" height="6" fill="#fff"/><rect x="14" y="2" width="4" height="8" fill="#ef4444"/><circle cx="16" cy="0" r="3" fill="#facc15"/></g>
+      </svg>`,
+
+      triforce: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+        <rect width="400" height="240" fill="#062c1e"/>
+        <g fill="#facc15" stroke="#fef08a" stroke-width="2.5">
+          <polygon points="200,32 246,112 154,112"/>
+          <polygon points="154,112 200,192 108,192"/>
+          <polygon points="246,112 292,192 200,192"/>
         </g>
       </svg>`,
 
-      starrynight: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
-        <rect width="400" height="240" fill="#1e3a8a"/>
-        <!-- Swirls -->
-        <path d="M 40 90 Q 110 40 180 88 T 300 78" fill="none" stroke="#60a5fa" stroke-width="14" stroke-linecap="round" opacity="0.7"/>
-        <path d="M 70 120 Q 150 70 220 115 T 350 105" fill="none" stroke="#93c5fd" stroke-width="8" stroke-linecap="round" opacity="0.65"/>
-        <!-- Stars & Crescent Moon -->
-        <circle cx="95" cy="54" r="14" fill="#fde047" opacity="0.9"/><circle cx="215" cy="48" r="11" fill="#fde047" opacity="0.85"/>
-        <circle cx="335" cy="54" r="24" fill="#facc15"/><circle cx="324" cy="48" r="18" fill="#1e3a8a"/>
-        <!-- Dark Cypress Tree on left -->
-        <path d="M 55 240 Q 45 140 72 52 Q 95 145 90 240 Z" fill="#091526"/>
-        <!-- Village hills -->
-        <path d="M 0 205 Q 160 165 400 198 L 400 240 L 0 240 Z" fill="#0f172a"/>
-      </svg>`,
-
-      thescream: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
-        <rect width="400" height="240" fill="#1e3a8a"/>
-        <!-- Wavy orange/red sky -->
-        <path d="M 0 0 L 400 0 L 400 95 Q 280 120 180 88 T 0 105 Z" fill="#ea580c"/>
-        <path d="M 0 35 Q 160 15 260 55 T 400 40" fill="none" stroke="#facc15" stroke-width="10"/>
-        <!-- Bridge railing -->
-        <line x1="0" y1="120" x2="220" y2="240" stroke="#78350f" stroke-width="16"/>
-        <!-- Screaming figure -->
-        <g transform="translate(215,150)">
-          <path d="M -26 90 Q -20 30 0 22 Q 20 30 26 90 Z" fill="#0f172a"/>
-          <ellipse cx="0" cy="-6" rx="22" ry="30" fill="#fde68a" stroke="#0f172a" stroke-width="2"/>
-          <circle cx="-8" cy="-12" r="4" fill="#0f172a"/><circle cx="8" cy="-12" r="4" fill="#0f172a"/>
-          <ellipse cx="0" cy="6" rx="7" ry="13" fill="#0f172a"/>
-          <path d="M -24 20 Q -32 -8 -20 -18 M 24 20 Q 32 -8 20 -18" fill="none" stroke="#fde68a" stroke-width="7" stroke-linecap="round"/>
+      stranger: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+        <rect width="400" height="240" fill="#18121e"/>
+        <path d="M 30 70 Q 115 95 200 72 Q 285 95 370 70" fill="none" stroke="#334155" stroke-width="3"/>
+        <circle cx="80" cy="80" r="8" fill="#ef4444"/><circle cx="140" cy="83" r="8" fill="#38bdf8"/>
+        <circle cx="200" cy="74" r="8" fill="#facc15"/><circle cx="260" cy="83" r="8" fill="#22c55e"/><circle cx="320" cy="80" r="8" fill="#a855f7"/>
+        <g fill="#e2e8f0" font-family="monospace" font-size="22" font-weight="900" text-anchor="middle">
+          <text x="80" y="120">R</text><text x="140" y="120">U</text><text x="200" y="120">N</text>
+        </g>
+        <!-- Upside down trees -->
+        <line x1="20" y1="150" x2="380" y2="150" stroke="#ef4444" stroke-width="2" stroke-dasharray="8 6"/>
+        <g fill="#0f172a" stroke="#ef4444" stroke-width="1.5" opacity="0.75">
+          <polygon points="90,150 70,210 110,210"/><polygon points="200,150 175,220 225,220"/><polygon points="310,150 290,205 330,205"/>
         </g>
       </svg>`,
 
-      tajmahal: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
-        <defs><linearGradient id="agra" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#312e81"/><stop offset="100%" stop-color="#f472b6"/></linearGradient></defs>
-        <rect width="400" height="240" fill="url(#agra)"/>
-        <g fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5">
-          <!-- Main dome -->
-          <path d="M 155 120 Q 155 58 200 44 Q 245 58 245 120 Z"/>
-          <line x1="200" y1="28" x2="200" y2="46" stroke="#f8fafc" stroke-width="3"/>
-          <!-- Main building -->
-          <rect x="122" y="120" width="156" height="82"/>
-          <path d="M 178 202 L 178 152 Q 200 132 222 152 L 222 202 Z" fill="#1e293b"/>
-          <!-- Minarets -->
-          <rect x="74" y="92" width="14" height="110"/><circle cx="81" cy="88" r="8"/>
-          <rect x="312" y="92" width="14" height="110"/><circle cx="319" cy="88" r="8"/>
-          <!-- Base -->
-          <rect x="52" y="202" width="296" height="16"/>
+      pickandroll: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+        <rect width="400" height="240" fill="#1e293b"/>
+        <rect x="25" y="18" width="350" height="204" fill="#b45309" opacity="0.25" stroke="#94a3b8" stroke-width="2"/>
+        <line x1="175" y1="30" x2="225" y2="30" stroke="#fff" stroke-width="3"/><circle cx="200" cy="38" r="6" fill="none" stroke="#f97316" stroke-width="2"/>
+        <!-- Ball handler (1) -->
+        <circle cx="135" cy="175" r="16" fill="#38bdf8" stroke="#fff" stroke-width="2"/><text x="135" y="181" fill="#081222" font-size="14" font-weight="900" text-anchor="middle">1</text>
+        <!-- Screener (5) -->
+        <circle cx="195" cy="135" r="16" fill="#facc15" stroke="#fff" stroke-width="2"/><text x="195" y="141" fill="#081222" font-size="14" font-weight="900" text-anchor="middle">5</text>
+        <!-- Screen T-bar -->
+        <line x1="168" y1="145" x2="188" y2="165" stroke="#facc15" stroke-width="4"/>
+        <!-- Roll arrow to basket -->
+        <path d="M 205 118 Q 225 85 205 55" fill="none" stroke="#facc15" stroke-width="3.5" stroke-dasharray="6 4"/>
+        <polygon points="205,48 198,60 212,60" fill="#facc15"/>
+        <!-- Dribble arrow -->
+        <path d="M 150 168 Q 210 162 270 115" fill="none" stroke="#38bdf8" stroke-width="3.5"/>
+        <polygon points="276,110 263,113 271,123" fill="#38bdf8"/>
+      </svg>`,
+
+      tardis: `<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+        <rect width="400" height="240" fill="#040b1a"/>
+        <g fill="#fff" opacity="0.7"><circle cx="50" cy="40" r="1.5"/><circle cx="340" cy="55" r="1.8"/><circle cx="310" cy="190" r="1.3"/><circle cx="80" cy="180" r="1.5"/></g>
+        <g transform="translate(152,24)">
+          <rect x="40" y="0" width="16" height="12" rx="3" fill="#fef08a"/>
+          <polygon points="10,12 86,12 96,24 0,24" fill="#1d4ed8"/>
+          <rect x="6" y="24" width="84" height="172" fill="#1e40af" stroke="#60a5fa" stroke-width="2"/>
+          <rect x="10" y="28" width="76" height="14" fill="#0f172a"/>
+          <text x="48" y="38" fill="#fff" font-size="7" font-weight="bold" text-anchor="middle">POLICE BOX</text>
+          <rect x="14" y="48" width="28" height="32" fill="#fef9c3" stroke="#1e3a8a" stroke-width="2"/>
+          <rect x="54" y="48" width="28" height="32" fill="#fef9c3" stroke="#1e3a8a" stroke-width="2"/>
+          <rect x="14" y="88" width="28" height="32" fill="#1e3a8a" stroke="#3b82f6"/>
+          <rect x="54" y="88" width="28" height="32" fill="#1e3a8a" stroke="#3b82f6"/>
+          <rect x="14" y="128" width="28" height="32" fill="#1e3a8a" stroke="#3b82f6"/>
+          <rect x="54" y="128" width="28" height="32" fill="#1e3a8a" stroke="#3b82f6"/>
         </g>
       </svg>`
     };
 
     /* ========================================================================
-       2. DEFAULT QUIZ DATA (3 ROUNDS x 25 + 5 FINAL THEMES = 80 UNIVERSAL Qs)
+       2. DEFAULT QUIZ DATA (3 ROUNDS x 25 + 5 FINAL THEMES = 80 QUESTIONS)
        ======================================================================== */
     const DEFAULT_QUIZ_DATA = {
       rounds: [
         {
-          id: 'r0', title: 'Раунд 1 • Разминка у ёлки',
+          id: 'r0', title: 'Раунд 1',
           themes: [
             {
-              title: 'Вокруг света',
+              title: 'IT и Технари',
               questions: [
-                { id: 'r1_t1_q1', value: 100, question: 'Столицей какого государства является город Канберра, а не более известные Сидней или Мельбурн?', answer: 'Австралия', comment: 'Канберру построили в 1913 году как компромисс между Сиднеем и Мельбурном.' },
-                { id: 'r1_t1_q2', value: 200, question: 'Какая единственная страна в мире имеет флаг не прямоугольной формы, а в виде двух соединённых треугольников?', answer: 'Непал', comment: 'Два треугольника символизируют Гималаи и две главные религии страны.' },
-                { id: 'r1_t1_q3', value: 300, question: 'Какой город мира расположен сразу в двух частях света — в Европе и в Азии, разделённый проливом Босфор?', answer: 'Стамбул', comment: 'Один из самых густонаселённых городов Европы и мира.' },
-                { id: 'r1_t1_q4', value: 400, question: 'Какая река протекает через большее число европейских столиц (целых четыре: Вена, Братислава, Будапешт, Белград), чем любая другая?', answer: 'Дунай', comment: 'Всего Дунай протекает по территории 10 государств.' },
-                { id: 'r1_t1_q5', value: 500, special: 'cat', question: 'В какой стране находится самая южная точка Африки — мыс Игольный (а вовсе не мыс Доброй Надежды)?', answer: 'ЮАР (Южно-Африканская Республика)', comment: 'Именно у мыса Игольный проходит условная граница между Атлантическим и Индийским океанами.' }
+                { id: 'r1_t1_q1', value: 100, question: 'Какой трёхзначный код состояния HTTP стал главным символом в интернете, означающим «Страница не найдена»?', answer: '404 (Not Found)', comment: 'А код 418 — это шуточный «I\'m a teapot».' },
+                { id: 'r1_t1_q2', value: 200, question: 'В 1947 году Грейс Хоппер извлекла из реле компьютера Mark II настоящего мотылька и вклеила его в журнал. Какой IT-термин стал популярен благодаря этому случаю?', answer: 'Баг (Bug / debugging)', comment: 'Запись в журнале гласила: «First actual case of bug being found».' },
+                { id: 'r1_t1_q3', value: 300, question: 'Эта структура данных работает по принципу LIFO («последним пришёл — первым ушёл»), прямо как стопка тарелок.', answer: 'Стек (Stack)', comment: 'В отличие от очереди (Queue), работающей по принципу FIFO.' },
+                { id: 'r1_t1_q4', value: 400, question: 'Какую команду в Git разработчики используют чаще всего, чтобы «забрать» свежие изменения из удалённого репозитория и сразу слить их со своей веткой?', answer: 'git pull', comment: 'По сути это связка git fetch + git merge.' },
+                { id: 'r1_t1_q5', value: 500, special: 'cat', question: 'Согласно этому эмпирическому закону, сформулированному сооснователем Intel в 1965 году, количество транзисторов на кристалле микросхемы удваивается примерно каждые два года.', answer: 'Закон Мура', comment: 'Сформулирован Гордоном Муром.' }
               ]
             },
             {
-              title: 'Кино и мультфильмы',
+              title: 'Баскетбол и Волейбол',
               questions: [
-                { id: 'r1_t2_q1', value: 100, question: 'Как звали зелёного огра из мультфильма студии DreamWorks, который жил на болоте и дружил с болтливым Ослом?', answer: 'Шрек', comment: 'Первый мультфильм, получивший премию «Оскар» за лучший полнометражный анимационный фильм.' },
-                { id: 'r1_t2_q2', value: 200, question: 'В фильме «Иван Васильевич меняет профессию» Жорж Милославский советует хранить деньги именно в ЭТОМ месте.', answer: 'В сберегательной кассе', comment: '«Граждане! Храните деньги в сберегательной кассе — если, конечно, они у вас есть!»' },
-                { id: 'r1_t2_q3', value: 300, question: 'В мультфильме «Рататуй» крысёнок Реми мечтает стать шеф-поваром в ресторане именно этого города.', answer: 'Париж', comment: 'Девиз шефа Гюсто: «Готовить может каждый».' },
-                { id: 'r1_t2_q4', value: 400, question: 'Какой актёр получил свой долгожданный первый «Оскар» в 2016 году за роль в фильме «Выживший»?', answer: 'Леонардо Ди Каприо', comment: 'Это была его пятая актёрская номинация.' },
-                { id: 'r1_t2_q5', value: 500, question: 'В каком культовом фильме Кристофера Нолана главные герои погружаются в многоуровневые сны, чтобы внедрить идею в подсознание?', answer: '«Начало» (Inception)', comment: 'Вышел в 2010 году, музыка Ханса Циммера.' }
+                { id: 'r1_t2_q1', value: 100, question: 'Сколько секунд даётся баскетбольной команде на атаку до касания мячом кольца по правилам FIBA и NBA?', answer: '24 секунды', comment: 'После подбора в нападении таймер сбрасывается до 14 секунд.' },
+                { id: 'r1_t2_q2', value: 200, question: 'Этот игрок в волейболе носит форму другого цвета, не имеет права подавать и атаковать выше сетки, зато отвечает за приём и защиту.', answer: 'Либеро', comment: 'С итальянского переводится как «свободный».' },
+                { id: 'r1_t2_q3', value: 300, question: 'В баскетболе так называют достижение, когда игрок набирает двузначные числа сразу по трём статистическим показателям (например, очки, подборы, передачи).', answer: 'Трипл-дабл (Triple-double)', comment: 'Рекордсмен NBA — Расселл Уэстбрук.' },
+                { id: 'r1_t2_q4', value: 400, question: 'Как в баскетболе называется эффектная комбинация, когда один игрок навешивает мяч к кольцу, а второй ловит его в воздухе и сразу вколачивает сверху?', answer: 'Аллей-уп (Alley-oop)', comment: 'Высший пилотаж командного взаимодействия.' },
+                { id: 'r1_t2_q5', value: 500, question: 'В волейболе подачу навылет, которую соперник не смог принять, называют «эйс» (Ace). Какую игральную карту обозначает это английское слово?', answer: 'Туз', comment: 'Тот же термин используется и в большом теннисе.' }
               ]
             },
             {
-              title: 'Угадай по минимализму',
+              title: 'Кино по минимализму',
               questions: [
-                { id: 'r1_t3_q1', value: 100, svgId: 'titanic', question: 'Назовите фильм по минималистичному постеру.', answer: '«Титаник» (Titanic)', comment: '1997 год, режиссёр Джеймс Кэмерон.' },
-                { id: 'r1_t3_q2', value: 200, svgId: 'harrypotter', question: 'Назовите киносерию по минималистичному постеру.', answer: '«Гарри Поттер»', comment: 'Шрам-молния, круглые очки и шарф Гриффиндора.' },
-                { id: 'r1_t3_q3', value: 300, svgId: 'lionking', question: 'Назовите культовый мультфильм по минималистичному постеру.', answer: '«Король Лев» (The Lion King)', comment: 'Скала Предков и сцена с маленьким Симбой.' },
-                { id: 'r1_t3_q4', value: 400, svgId: 'matrix', question: 'Назовите фильм по минималистичному постеру.', answer: '«Матрица» (The Matrix)', comment: 'Красная или синяя таблетка?' },
-                { id: 'r1_t3_q5', value: 500, svgId: 'homealone', question: 'Назовите новогоднюю комедию по минималистичному постеру.', answer: '«Один дома» (Home Alone)', comment: 'Кевин Маккаллистер и его знаменитый крик!' }
+                { id: 'r1_t3_q1', value: 100, svgId: 'matrix', question: 'Назовите фильм по минималистичному постеру.', answer: '«Матрица» (The Matrix)', comment: '1999 год, Вачовски.' },
+                { id: 'r1_t3_q2', value: 200, svgId: 'interstellar', question: 'Назовите фильм по минималистичному постеру.', answer: '«Интерстеллар» (Interstellar)', comment: 'Чёрная дыра Гаргантюа, рассчитанная Кипом Торном.' },
+                { id: 'r1_t3_q3', value: 300, svgId: 'lotr', question: 'Назовите кинотрилогию по минималистичному постеру.', answer: '«Властелин колец» (The Lord of the Rings)', comment: 'Кольцо Всевластия и Роковая гора.' },
+                { id: 'r1_t3_q4', value: 400, svgId: 'breakingbad', question: 'Назовите сериал по минималистичному постеру.', answer: '«Во все тяжкие» (Breaking Bad)', comment: '35 — бром (Br), 56 — барий (Ba).' },
+                { id: 'r1_t3_q5', value: 500, svgId: 'inception', question: 'Назовите фильм по минималистичному постеру.', answer: '«Начало» (Inception)', comment: 'Тотем-волчок Кобба.' }
               ]
             },
             {
-              title: 'Еда и напитки',
+              title: 'Кино и Сериалы',
               questions: [
-                { id: 'r1_t4_q1', value: 100, question: 'Какой главный ингредиент (овощ/фрукт) является основой мексиканского соуса гуакамоле?', answer: 'Авокадо', comment: 'Название происходит от ацтекского слова ahuacamolli.' },
-                { id: 'r1_t4_q2', value: 200, question: 'Какая пряность считается самой дорогой в мире по весу, поскольку её собирают вручную из рылец цветков крокуса?', answer: 'Шафран', comment: 'Для получения 1 кг шафрана требуется около 150 тысяч цветков.' },
-                { id: 'r1_t4_q3', value: 300, question: 'Классический итальянский десерт «тирамису» в дословном переводе с итальянского означает именно ЭТУ ободряющую фразу.', answer: '«Подними меня вверх» (или «Взбодри меня»)', comment: 'Всё благодаря сочетанию крепкого кофе эспрессо и какао.' },
-                { id: 'r1_t4_q4', value: 400, special: 'auction', question: 'В оригинальном рецепте салата «Оливье» XIX века вместо привычной нам варёной колбасы шеф Люсьен Оливье использовал мясо этих птиц и раковые шейки.', answer: 'Рябчики', comment: 'Также в оригинале были каперсы и чёрная паюсная икра.' },
-                { id: 'r1_t4_q5', value: 500, question: 'Какой напиток в XVII веке в Европе называли «дьявольским вином», а его изобретение легенда приписывает монаху Дому Периньону?', answer: 'Шампанское', comment: 'Хотя игристые вина делали и раньше, Дом Периньон усовершенствовал технологию и пробки.' }
+                { id: 'r1_t4_q1', value: 100, question: 'В американском сериале «Офис» Джим Халперт в самом первом эпизоде поместил степлер Дуайта именно в ЭТО.', answer: 'В желе', comment: 'Легендарный пранк, ставший визитной карточкой сериала.' },
+                { id: 'r1_t4_q2', value: 200, question: 'По какой популярной MOBA-игре был снят хитовый анимационный сериал «Аркейн» (Arcane) о сёстрах Вай и Джинкс?', answer: 'League of Legends', comment: 'Студия Fortiche и Riot Games.' },
+                { id: 'r1_t4_q3', value: 300, question: 'В фильмах Квентина Тарантино часто мелькает вымышленная марка сигарет, а в «Криминальном чтиве» Винсент Вега рассказывает, как в Париже называют Четвертьфунтовый чизбургер. Как именно?', answer: 'Роял с сыром (Royale with Cheese)', comment: 'Из-за метрической системы во Франции!' },
+                { id: 'r1_t4_q4', value: 400, special: 'auction', question: 'В «Теории Большого взрыва» Шелдон расширил игру «Камень, ножницы, бумага», добавив ещё два элемента. Назовите оба.', answer: 'Ящерица и Спок', comment: 'Спок ломает ножницы и испаряет камень.' },
+                { id: 'r1_t4_q5', value: 500, question: 'В «Бойцовском клубе» главного героя часто ошибочно называют Джеком. Но как его на самом деле зовут по сюжету и в титрах?', answer: 'У него нет имени (Рассказчик / Narrator)', comment: '«Джек» был лишь из цитат старых медицинских журналов.' }
               ]
             },
             {
-              title: 'Новогодний калейдоскоп',
+              title: 'Новогодний движ',
               questions: [
-                { id: 'r1_t5_q1', value: 100, question: 'В каком городе России находится официальная вотчина Деда Мороза?', answer: 'Великий Устюг', comment: 'Вологодская область — туда ежегодно приходят сотни тысяч писем.' },
-                { id: 'r1_t5_q2', value: 200, question: 'В Испании под бой новогодних курантов принято успеть съесть ровно 12 этих ягод, загадывая желание.', answer: 'Виноград (12 виноградин)', comment: 'По одной виноградине на каждый удар часов.' },
-                { id: 'r1_t5_q3', value: 300, question: 'В Италии существовала колоритная новогодняя традиция выбрасывать из окон именно ЭТО, чтобы освободить место для нового.', answer: 'Старую мебель и ненужные вещи', comment: 'Сейчас традиция почти ушла в прошлое ради безопасности прохожих.' },
-                { id: 'r1_t5_q4', value: 400, question: 'Как зовут финского «коллегу» Деда Мороза, чьё имя в дословном переводе означает «Рождественский козёл»?', answer: 'Йоулупукки', comment: 'Он живёт в Лапландии, в городе Рованиеми.' },
-                { id: 'r1_t5_q5', value: 500, question: 'Какой русский царь в декабре 1699 года издал указ перенести празднование Нового года с 1 сентября на 1 января и украшать дома хвойными ветками?', answer: 'Пётр I (Пётр Великий)', comment: 'С 1700 года Россия перешла на новое летоисчисление.' }
+                { id: 'r1_t5_q1', value: 100, question: 'В фильме «Ирония судьбы» герои оказались в одинаковых домах в Москве и Ленинграде. На какой улице стояли эти дома?', answer: '3-я улица Строителей', comment: 'Дом 25, квартира 12.' },
+                { id: 'r1_t5_q2', value: 200, question: 'В Испании под бой новогодних курантов принято успеть съесть ровно 12 этих ягод — по одной на каждый удар, загадывая желание.', answer: 'Виноград (12 виноградин)', comment: 'Традиция Las doce uvas de la suerte.' },
+                { id: 'r1_t5_q3', value: 300, question: 'Именно жители этого тихоокеанского островного государства (часовой пояс UTC+14) встречают Новый год самыми первыми на планете.', answer: 'Кирибати (остров Рождества)', comment: 'На 11 часов раньше Москвы.' },
+                { id: 'r1_t5_q4', value: 400, question: 'В Японии на Новый год в буддийских храмах в колокол бьют ровно 108 раз. Почему именно столько?', answer: 'По числу человеческих пороков/страстей в буддизме', comment: 'Считается, что каждый удар очищает от одного порока.' },
+                { id: 'r1_t5_q5', value: 500, question: 'В «Карнавальной ночи» подвыпивший лектор размышлял о звёздах на небе и резюмировал, что лучше всего, конечно, именно СТОЛЬКО звёздочек.', answer: 'Пять звёздочек', comment: '«Одна звёздочка, две звёздочки... лучше всего — пять звёздочек!»' }
               ]
             }
           ]
         },
         {
-          id: 'r1', title: 'Раунд 2 • Полный вперёд',
+          id: 'r1', title: 'Раунд 2',
           themes: [
             {
-              title: 'История без пыли',
+              title: '8-битная угадайка',
               questions: [
-                { id: 'r2_t1_q1', value: 200, question: 'Какое из Семи чудес древнего мира единственное сохранилось до наших дней?', answer: 'Пирамида Хеопса (Великая пирамида в Гизе)', comment: 'Её возраст — около 4500 лет.' },
-                { id: 'r2_t1_q2', value: 400, question: 'В 1867 году Российская империя продала США эту огромную территорию за 7,2 миллиона долларов золотом.', answer: 'Аляска', comment: 'Примерно по 2 цента за акр.' },
-                { id: 'r2_t1_q3', value: 600, question: 'Сколько лет на самом деле длилась знаменитая Столетняя война между Англией и Францией (с перерывами)?', answer: '116 лет (1337–1453)', comment: 'Название «Столетняя» придумали историки уже в XIX веке.' },
-                { id: 'r2_t1_q4', value: 800, question: 'Какой город в 79 году нашей эры был погребён под слоем вулканического пепла после извержения Везувия?', answer: 'Помпеи (также Геркуланум)', comment: 'Пепел законсервировал город, подарив археологам уникальную капсулу времени.' },
-                { id: 'r2_t1_q5', value: 1000, question: 'Кто в 1961 году стал первым человеком в космосе, а кто в 1969 году — первым человеком, ступившим на Луну?', answer: 'Юрий Гагарин и Нил Армстронг', comment: 'Два главных космических триумфа XX века.' }
+                { id: 'r2_t1_q1', value: 200, audioId: 'jingle_bells', question: 'Угадайте знаменитую новогоднюю мелодию.', answer: 'Jingle Bells', comment: 'Написана Джеймсом Пьерпонтом ещё в 1857 году.' },
+                { id: 'r2_t1_q2', value: 400, audioId: 'mario', question: 'Из какой культовой видеоигры эта музыкальная тема?', answer: 'Super Mario Bros.', comment: 'Композитор Кодзи Кондо, 1985 год.' },
+                { id: 'r2_t1_q3', value: 600, audioId: 'tetris', question: 'Из какой игры эта легендарная 8-битная тема (засчитывается и название народной песни)?', answer: 'Тетрис (или «Коробейники»)', comment: 'Версия для Game Boy 1989 года.' },
+                { id: 'r2_t1_q4', value: 800, audioId: 'imperial', question: 'Назовите киновселенную (или саму композицию), которую слышите.', answer: '«Звёздные войны» — Имперский марш', comment: 'Тема Дарта Вейдера, Джон Уильямс.' },
+                { id: 'r2_t1_q5', value: 1000, audioId: 'seven_nation', question: 'Этот знаменитый басовый рифф скандируют болельщики на стадионах по всему миру. Назовите трек или группу.', answer: 'The White Stripes — Seven Nation Army', comment: 'Главный неофициальный гимн спортивных арен.' }
               ]
             },
             {
-              title: 'Угадай мелодию (8-бит)',
+              title: 'Видеоигры',
               questions: [
-                { id: 'r2_t2_q1', value: 200, audioId: 'jingle_bells', question: 'Угадайте знаменитую новогоднюю мелодию.', answer: 'Jingle Bells', comment: 'Написана Джеймсом Пьерпонтом ещё в 1857 году.' },
-                { id: 'r2_t2_q2', value: 400, audioId: 'imperial', question: 'Назовите киновселенную или название этой грозной мелодии.', answer: '«Звёздные войны» — Имперский марш', comment: 'Тема Дарта Вейдера, композитор Джон Уильямс.' },
-                { id: 'r2_t2_q3', value: 600, audioId: 'fur_elise', question: 'Угадайте знаменитое фортепианное произведение Людвига ван Бетховена.', answer: '«К Элизе» (Für Elise)', comment: 'Написана около 1810 года, но опубликована лишь спустя 40 лет после смерти композитора.' },
-                { id: 'r2_t2_q4', value: 800, audioId: 'harry_potter', question: 'Из какой волшебной кинофраншизы эта узнаваемая музыкальная тема?', answer: '«Гарри Поттер» (Hedwig\'s Theme)', comment: 'Написана Джоном Уильямсом.' },
-                { id: 'r2_t2_q5', value: 1000, audioId: 'mountain_king', question: 'Угадайте знаменитую классическую пьесу Эдварда Грига из сюиты «Пер Гюнт».', answer: '«В пещере горного короля»', comment: 'Знаменита постепенным ускорением темпа и нарастанием громкости.' }
+                { id: 'r2_t2_q1', value: 200, question: 'В серии игр «Ведьмак» Геральт носит за спиной два меча: стальной — для людей, а из какого металла выкован второй?', answer: 'Серебро (серебряный меч)', comment: 'Хотя сам Геральт говорил, что «оба для чудовищ».' },
+                { id: 'r2_t2_q2', value: 400, question: 'В Counter-Strike многие популярные карты (dust2, inferno, mirage) начинаются с префикса de_. Что означает это сокращение?', answer: 'Defuse (обезвреживание бомбы)', comment: 'А cs_ — карты со спасением заложников.' },
+                { id: 'r2_t2_q3', value: 600, question: 'Как зовут главного босса в Dota 2, после убийства которого выпадает щит бессмертия Aegis of the Immortal?', answer: 'Рошан (Roshan)', comment: 'Его имя — анаграмма от имени боулингового шара одного из разработчиков.' },
+                { id: 'r2_t2_q4', value: 800, special: 'cat', question: 'Какой фразой про кондитерское изделие прославилась головоломка Portal от Valve?', answer: 'The cake is a lie («Торт — это ложь»)', comment: 'Надпись, оставленная на стенах лаборатории Aperture Science.' },
+                { id: 'r2_t2_q5', value: 1000, question: 'Какой знаменитый писатель-фантаст помогал студии FromSoftware придумывать лор и мифологию для игры Elden Ring?', answer: 'Джордж Мартин', comment: 'Автор «Песни Льда и Пламени» («Игры престолов»).' }
               ]
             },
             {
-              title: 'Ребусы и пиктограммы',
+              title: 'Схемы и Ребусы',
               questions: [
-                { id: 'r2_t3_q1', value: 200, svgId: 'rebus_cat_bag', question: 'Какой известный фразеологизм (и спецвопрос нашей игры) зашифрован на картинке?', answer: 'Кот в мешке', comment: 'Означает покупку или выбор вслепую.' },
-                { id: 'r2_t3_q2', value: 400, svgId: 'rebus_elephant_fly', question: 'Какое крылатое выражение зашифровано на этой пиктограмме?', answer: 'Делать из мухи слона', comment: 'Сильно преувеличивать мелкую проблему.' },
-                { id: 'r2_t3_q3', value: 600, svgId: 'rebus_two_hares', question: 'Какую известную пословицу иллюстрирует эта схема?', answer: 'За двумя зайцами погонишься — ни одного не поймаешь', comment: 'Классика о распылении внимания.' },
-                { id: 'r2_t3_q4', value: 800, svgId: 'rebus_white_crow', question: 'Какой фразеологизм о человеке, не похожем на остальных, изображён здесь?', answer: 'Белая ворона', comment: 'Выражение восходит ещё к сатирам древнеримского поэта Ювенала.' },
-                { id: 'r2_t3_q5', value: 1000, svgId: 'rebus_time_money', question: 'Какая знаменитая афористичная формула Бенджамина Франклина зашифрована на картинке?', answer: 'Время — деньги', comment: 'Впервые прозвучала в 1748 году в «Советах молодому купцу».' }
+                { id: 'r2_t3_q1', value: 200, svgId: 'basketball3pt', question: 'Что за линия выделена жёлтым цветом на этой схеме площадки?', answer: 'Трёхочковая линия (дуга)', comment: 'В углах дистанция чуть короче — 6,60 м (FIBA) и 6,70 м (NBA).' },
+                { id: 'r2_t3_q2', value: 400, svgId: 'xorGate', question: 'Какую логическую операцию описывают этот вентиль и таблица истинности?', answer: 'XOR (исключающее ИЛИ / сложение по модулю 2)', comment: 'Выдаёт 1 только тогда, когда входы различаются.' },
+                { id: 'r2_t3_q3', value: 600, svgId: 'volleyballZones', question: 'В волейболе при переходе подачи игроки сдвигаются по зонам. В какую сторону (по часовой или против часовой стрелки) происходит переход?', answer: 'По часовой стрелке', comment: 'Зоны пронумерованы против часовой, а переход идёт 2→1→6→5→4→3→2 — по часовой!' },
+                { id: 'r2_t3_q4', value: 800, svgId: 'resistors', question: 'Два одинаковых резистора по 10 Ом соединены параллельно. Чему равно общее сопротивление этого участка цепи?', answer: '5 Ом', comment: 'При параллельном соединении двух одинаковых резисторов сопротивление делится пополам.' },
+                { id: 'r2_t3_q5', value: 1000, svgId: 'bridges', question: 'Какую знаменитую математическую задачу XVIII века, положившую начало теории графов, иллюстрирует эта схема?', answer: 'Задача о семи кёнигсбергских мостах (Эйлер)', comment: 'Леонард Эйлер доказал, что пройти по всем 7 мостам по одному разу невозможно.' }
               ]
             },
             {
-              title: 'Слово не воробей',
+              title: 'Физика и Логика',
               questions: [
-                { id: 'r2_t4_q1', value: 200, question: 'Как называется слово или фраза, которые одинаково читаются слева направо и справа налево (например, «шалаш» или «топот»)?', answer: 'Палиндром', comment: 'Знаменитый пример: «А роза упала на лапу Азора».' },
-                { id: 'r2_t4_q2', value: 400, question: 'Какое слово в русском языке произошло от выражения «бить по чему-то пустому», а сегодня означает пустую болтовню и безделье? (Подсказка: «бить ...»)', answer: 'Баклуши («бить баклуши»)', comment: 'Баклуши — деревянные заготовки для ложек; их раскалывание считалось самой лёгкой работой.' },
-                { id: 'r2_t4_q3', value: 600, special: 'cat', question: 'Из какого языка в русский пришли слова «зонтик», «галстук», «брюки» и «флаг» (в основном в петровскую эпоху)?', answer: 'Из голландского (нидерландского)', comment: 'Слово «зонтик» (zonnedek) буквально означало «навес от солнца» на корабле.' },
-                { id: 'r2_t4_q4', value: 800, question: 'Какой музыкальный инструмент буквально переводится с итальянского как «громко-тихо»?', answer: 'Фортепиано', comment: 'Forte — громко, piano — тихо.' },
-                { id: 'r2_t4_q5', value: 1000, question: 'Что в древнегреческом языке изначально означало слово «идиот» (idiotes)?', answer: 'Частное лицо (человек, не участвующий в политической жизни полиса)', comment: 'Лишь спустя века слово приобрело негативный оттенок.' }
+                { id: 'r2_t4_q1', value: 200, question: 'Какой закон физики объясняет, почему, если резко выдернуть скатерть из-под посуды, тарелки останутся стоять на столе?', answer: 'Первый закон Ньютона (закон инерции)', comment: 'Тело сохраняет состояние покоя при кратковременном импульсе.' },
+                { id: 'r2_t4_q2', value: 400, question: 'Назовите температуру, при которой шкала Цельсия и шкала Фаренгейта показывают абсолютно одинаковое число.', answer: '−40 градусов', comment: '1.8 × (−40) + 32 = −40.' },
+                { id: 'r2_t4_q3', value: 600, question: 'Из-за этого волнового эффекта звук сирены приближающейся скорой помощи кажется выше, а удаляющейся — ниже.', answer: 'Эффект Доплера', comment: 'Используется и в астрономии, и в дорожных радарах.' },
+                { id: 'r2_t4_q4', value: 800, special: 'auction', question: 'Если в закрытой комнате с идеальной теплоизоляцией открыть дверцу включённого холодильника, станет ли в комнате холоднее или теплее?', answer: 'Станет теплее', comment: 'Холодильник перекачивает тепло изнутри наружу, плюс сам компрессор выделяет тепло от электричества.' },
+                { id: 'r2_t4_q5', value: 1000, question: 'В парадоксе дней рождения сколько примерно человек достаточно собрать в комнате, чтобы вероятность совпадения дней рождения хотя бы у двоих превысила 50%?', answer: '23 человека', comment: 'Интуиция подсказывает ~180, но комбинаторика даёт ровно 23!' }
               ]
             },
             {
-              title: 'Живая природа',
+              title: 'Спорт: рекорды и факты',
               questions: [
-                { id: 'r2_t5_q1', value: 200, question: 'Сколько сердец бьётся в теле обычного осьминога?', answer: 'Три сердца', comment: 'Два качают кровь через жабры, а третье — по всему телу.' },
-                { id: 'r2_t5_q2', value: 400, question: 'Какая птица — единственная в мире, способная полноценно летать хвостом вперёд?', answer: 'Колибри', comment: 'Её крылья совершают до 80 взмахов в секунду.' },
-                { id: 'r2_t5_q3', value: 600, question: 'Какого цвета на самом деле кожа у белого медведя под его густой белой шерстью?', answer: 'Чёрного цвета', comment: 'Тёмная кожа помогает поглощать солнечное тепло, а шерстинки на самом деле прозрачные и полые.' },
-                { id: 'r2_t5_q4', value: 800, special: 'auction', question: 'Какой орган человеческого тела потребляет около 20% всего кислорода и энергии организма, хотя составляет всего около 2% его массы?', answer: 'Головной мозг', comment: 'Даже во сне мозг продолжает активно работать.' },
-                { id: 'r2_t5_q5', value: 1000, question: 'Какое животное считается самым быстрым на суше, а какое — самым быстрым в пикирующем полёте?', answer: 'Гепард (суша) и сапсан (воздух)', comment: 'Сапсан в пике разгоняется свыше 300 км/ч!' }
+                { id: 'r2_t5_q1', value: 200, question: 'Сколько игроков от ОДНОЙ команды одновременно находится на площадке в классическом волейболе и сколько — в пляжном?', answer: '6 в классическом и 2 в пляжном', comment: 'И площадка в пляжном чуть меньше: 16×8 м вместо 18×9 м.' },
+                { id: 'r2_t5_q2', value: 400, question: 'На Олимпиаде 1992 года в Барселоне сборная США по баскетболу впервые привезла звёзд NBA и получила это культовое прозвище.', answer: 'Dream Team («Команда мечты»)', comment: 'Джордан, Мэджик, Бёрд — средняя разница +44 очка.' },
+                { id: 'r2_t5_q3', value: 600, question: 'Знаменитый красно-синий логотип NBA с белым силуэтом баскетболиста был срисован с фотографии этого легендарного защитника «Лейкерс».', answer: 'Джерри Уэст', comment: 'Его так и прозвали — «The Logo».' },
+                { id: 'r2_t5_q4', value: 800, question: 'В 2023 году этот баскетболист побил «вечный» рекорд Карима Абдул-Джаббара и стал лучшим снайпером в истории регулярных чемпионатов NBA.', answer: 'Леброн Джеймс', comment: 'Он же первым в истории перешагнул отметку в 40 000 очков.' },
+                { id: 'r2_t5_q5', value: 1000, question: 'В 1891 году Джеймс Нейсмит изобрёл баскетбол, прибив к балкону спортзала ЭТИ два предмета (дно сначала даже не вырезали).', answer: 'Корзины из-под персиков', comment: 'От слова basket игра и получила название.' }
               ]
             }
           ]
@@ -1091,53 +1045,53 @@
           id: 'r2', title: 'Раунд 3 • Повышаем ставки',
           themes: [
             {
-              title: 'Наука и космос',
+              title: 'Архитектура и Код PRO',
               questions: [
-                { id: 'r3_t1_q1', value: 300, question: 'Какая планета Солнечной системы — самая горячая (температура на поверхности выше +460 °C), хотя она и не ближайшая к Солнцу?', answer: 'Венера', comment: 'Из-за мощнейшего парникового эффекта в её плотной атмосфере.' },
-                { id: 'r3_t1_q2', value: 600, question: 'Какой химический элемент в таблице Менделеева обозначается символом Au и почему именно этими буквами?', answer: 'Золото (от латинского Aurum)', comment: 'А серебро — Ag (Argentum).' },
-                { id: 'r3_t1_q3', value: 900, question: 'Почему небо в ясный день кажется нам голубым, а на закате — красным и оранжевым?', answer: 'Из-за рассеяния солнечного света в атмосфере (рэлеевское рассеяние)', comment: 'Короткие синие волны рассеиваются сильнее всего.' },
-                { id: 'r3_t1_q4', value: 1200, special: 'cat', question: 'Сколько примерно минут требуется солнечному свету, чтобы долететь от Солнца до Земли?', answer: 'Около 8 минут (8 мин 20 сек)', comment: 'Расстояние — около 150 миллионов километров.' },
-                { id: 'r3_t1_q5', value: 1500, question: 'Какая единственная планета Солнечной системы вращается вокруг своей оси «лёжа на боку» (наклон оси около 98°)?', answer: 'Уран', comment: 'Из-за этого полярный день и полярная ночь там длятся по 42 земных года.' }
+                { id: 'r3_t1_q1', value: 300, question: 'Какая классическая алгоритмическая сложность (в O-нотации) у бинарного поиска в отсортированном массиве?', answer: 'O(log n)', comment: 'На каждом шаге область поиска делится пополам.' },
+                { id: 'r3_t1_q2', value: 600, question: 'Как называется проблема 2038 года, из-за которой 19 января 2038 года старые 32-битные Unix-системы могут сбросить время в 1901 год?', answer: 'Переполнение 32-битного знакового счётчика Unix-времени (int32)', comment: 'Секунды с 1 января 1970 года достигнут максимума 2³¹ − 1.' },
+                { id: 'r3_t1_q3', value: 900, question: 'Какая архитектура нейросетей, представленная Google в статье «Attention Is All You Need» (2017), лежит в основе современных LLM?', answer: 'Трансформер (Transformer)', comment: 'Буква T в аббревиатуре GPT как раз означает Transformer.' },
+                { id: 'r3_t1_q4', value: 1200, special: 'cat', question: 'В криптографии алгоритм шифрования с открытым ключом RSA назван по первым буквам фамилий его создателей. Сколько человек его создали?', answer: 'Три (Ривест, Шамир, Адлеман)', comment: 'Рон Ривест, Ади Шамир и Леонард Адлеман, 1977 год.' },
+                { id: 'r3_t1_q5', value: 1500, question: 'Какая ошибка в 1996 году привела к взрыву европейской ракеты-носителя Ariane 5 через 37 секунд после старта?', answer: 'Переполнение целого числа (преобразование 64-битного float в 16-битный int)', comment: 'Один из самых дорогих программных багов в истории (~$370 млн).' }
               ]
             },
             {
-              title: 'Музыкальные хиты PRO (8-бит)',
+              title: 'Баскет и Волейбол PRO',
               questions: [
-                { id: 'r3_t2_q1', value: 300, audioId: 'yolochka', question: 'Угадайте новогоднюю классику в 8-битной обработке.', answer: '«В лесу родилась ёлочка»', comment: 'Главная новогодняя песня с 1905 года.' },
-                { id: 'r3_t2_q2', value: 600, audioId: 'mission', question: 'Главная тема какой шпионской кинофраншизы звучит сейчас?', answer: '«Миссия невыполнима» (Mission: Impossible)', comment: 'Необычный размер 5/4 написал Лало Шифрин.' },
-                { id: 'r3_t2_q3', value: 900, audioId: 'pirates', question: 'Из какой приключенческой киносерии эта зажигательная тема?', answer: '«Пираты Карибского моря» (He\'s a Pirate)', comment: 'Клаус Бадельт и Ханс Циммер.' },
-                { id: 'r3_t2_q4', value: 1200, audioId: 'ode_to_joy', question: 'Угадайте знаменитую мелодию из Девятой симфонии Бетховена, ставшую гимном Евросоюза.', answer: '«Ода к радости»', comment: 'Написана на стихи Фридриха Шиллера.' },
-                { id: 'r3_t2_q5', value: 1500, audioId: 'rickroll', question: 'Вас только что зарикроллили в 8-битном формате! Назовите исполнителя или название этой песни.', answer: 'Rick Astley — Never Gonna Give You Up', comment: 'Главный музыкальный пранк интернета с 2007 года.' }
+                { id: 'r3_t2_q1', value: 300, question: 'Как называется баскетбольный финт в проходе, когда игрок делает первый шаг в одну сторону, а второй резко в противоположную, обходя защитника?', answer: 'Евростеп (Eurostep)', comment: 'В NBA его популяризировали Ману Джинобили и Джеймс Харден.' },
+                { id: 'r3_t2_q2', value: 600, question: 'Как в волейболе называется атака игрока задней линии из 6-й зоны с вылетом из-за трёхметровой линии по центру сетки?', answer: 'Пайп (Pipe)', comment: 'Одна из самых зрелищных и сложных для блока комбинаций.' },
+                { id: 'r3_t2_q3', value: 900, question: 'Как в баскетболе называется нарушение, когда защитник накрывает мяч уже на нисходящей траектории к кольцу (за что сопернику автоматически засчитывают очки)?', answer: 'Гоалтендинг (Goaltending / помеха попаданию)', comment: 'Мяч можно блокировать только пока он летит вверх или в высшей точке.' },
+                { id: 'r3_t2_q4', value: 1200, question: 'В финале Олимпиады-2012 в Лондоне мужская сборная России по волейболу совершила легендарный камбэк, отыгравшись со счёта 0:2 по партиям против ЭТОЙ сборной.', answer: 'Сборная Бразилии', comment: 'Тренер Владимир Алекно перевёл Дмитрия Мусэрского в диагональ — и это сработало!' },
+                { id: 'r3_t2_q5', value: 1500, question: 'Какой баскетболист набрал легендарные 100 очков в одном матче NBA в 1962 году — рекорд, который до сих пор никто не побил?', answer: 'Уилт Чемберлен', comment: 'Ближе всех подобрался Коби Брайант — 81 очко в 2006 году.' }
               ]
             },
             {
-              title: 'Силуэты и шедевры',
+              title: 'Визуальные загадки PRO',
               questions: [
-                { id: 'r3_t3_q1', value: 300, svgId: 'eiffel', question: 'Назовите знаменитую достопримечательность по силуэту.', answer: 'Эйфелева башня (Париж)', comment: 'Построена к Всемирной выставке 1889 года.' },
-                { id: 'r3_t3_q2', value: 600, svgId: 'colosseum', question: 'Назовите античный памятник архитектуры по минималистичному силуэту.', answer: 'Колизей (Рим)', comment: 'Вмещал до 50 тысяч зрителей.' },
-                { id: 'r3_t3_q3', value: 900, svgId: 'starrynight', question: 'Назовите знаменитую картину (и её автора) по этой стилизованной схеме.', answer: '«Звёздная ночь» (Винсент Ван Гог)', comment: 'Написана в 1889 году в Сен-Реми-де-Прованс.' },
-                { id: 'r3_t3_q4', value: 1200, svgId: 'thescream', question: 'Назовите знаменитую картину (и её автора) по этой стилизованной схеме.', answer: '«Крик» (Эдвард Мунк)', comment: 'Один из самых узнаваемых образов в истории живописи.' },
-                { id: 'r3_t3_q5', value: 1500, svgId: 'tajmahal', question: 'Назовите этот белоснежный мавзолей-мечеть в индийском городе Агра.', answer: 'Тадж-Махал', comment: 'Построен падишахом Шах-Джаханом в память о жене Мумтаз-Махал.' }
+                { id: 'r3_t3_q1', value: 300, svgId: 'portal', question: 'Назовите видеоигру по минималистичной иллюстрации.', answer: 'Portal (Portal / Portal 2)', comment: 'Синий и оранжевый порталы + тортик.' },
+                { id: 'r3_t3_q2', value: 600, svgId: 'triforce', question: 'Этот золотой артефакт (Трифорс) — главный символ какой знаменитой игровой серии Nintendo?', answer: 'The Legend of Zelda', comment: 'Символизирует Силу, Мудрость и Отвагу.' },
+                { id: 'r3_t3_q3', value: 900, svgId: 'stranger', question: 'Назовите популярный сериал Netflix по этой минималистичной иллюстрации.', answer: '«Очень странные дела» (Stranger Things)', comment: 'Гирлянда с буквами и Изнанка (Upside Down).' },
+                { id: 'r3_t3_q4', value: 1200, svgId: 'pickandroll', question: 'Какая классическая баскетбольная комбинация («заслон и провал под кольцо») изображена на этой тактической схеме?', answer: 'Пик-н-ролл (Pick and roll / «двоечка»)', comment: 'Игрок 5 ставит заслон и открывается под кольцо.' },
+                { id: 'r3_t3_q5', value: 1500, svgId: 'tardis', question: 'Как называется эта машина времени из культового британского научно-фантастического сериала?', answer: 'ТАРДИС (TARDIS, «Доктор Кто»)', comment: 'Внутри она больше, чем снаружи!' }
               ]
             },
             {
-              title: 'Искусство и литература',
+              title: '8-битные хиты: Раунд 3',
               questions: [
-                { id: 'r3_t4_q1', value: 300, question: 'В каком музее Парижа хранится знаменитая «Мона Лиза» Леонардо да Винчи?', answer: 'Лувр', comment: 'Картина защищена пуленепробиваемым стеклом.' },
-                { id: 'r3_t4_q2', value: 600, question: 'Кто из русских писателей является автором романа «Мастер и Маргарита», где дьявол Воланд посещает Москву?', answer: 'Михаил Булгаков', comment: '«Рукописи не горят!»' },
-                { id: 'r3_t4_q3', value: 900, question: 'В древнегреческой мифологии какой герой совершил 12 подвигов, включая победу над Немейским львом и очистку Авгиевых конюшен?', answer: 'Геракл (Геркулес)', comment: 'Сын Зевса и смертной женщины Алкмены.' },
-                { id: 'r3_t4_q4', value: 1200, question: 'Какой знаменитый балет Петра Ильича Чайковского стал главным новогодним спектаклем во всём мире?', answer: '«Щелкунчик»', comment: 'Написан по мотивам сказки Э. Т. А. Гофмана.' },
-                { id: 'r3_t4_q5', value: 1500, question: 'Уильям Шекспир написал трагедию о принце Датском, произносящем монолог «Быть или не быть». Как звали этого принца?', answer: 'Гамлет', comment: 'А его возлюбленную звали Офелия.' }
+                { id: 'r3_t4_q1', value: 300, audioId: 'yolochka', question: 'Угадайте новогоднюю классику в 8-битной обработке.', answer: '«В лесу родилась ёлочка»', comment: 'Главная новогодняя песня с 1905 года.' },
+                { id: 'r3_t4_q2', value: 600, audioId: 'mission', question: 'Главная тема какой шпионской кинофраншизы звучит сейчас?', answer: '«Миссия невыполнима» (Mission: Impossible)', comment: 'Необычный размер 5/4 написал Лало Шифрин.' },
+                { id: 'r3_t4_q3', value: 900, audioId: 'pirates', question: 'Из какой приключенческой киносерии эта зажигательная тема?', answer: '«Пираты Карибского моря» (He\'s a Pirate)', comment: 'Клаус Бадельт и Ханс Циммер.' },
+                { id: 'r3_t4_q4', value: 1200, audioId: 'megalovania', question: 'Этот культовый 8-битный трек (Megalovania) стал мемом и звучит в финальной битве какой инди-игры?', answer: 'Undertale', comment: 'Битва с Сансом; композитор — Тоби Фокс.' },
+                { id: 'r3_t4_q5', value: 1500, audioId: 'rickroll', question: 'Вас только что зарикроллили в 8-битном формате! Назовите исполнителя или название этой песни.', answer: 'Rick Astley — Never Gonna Give You Up', comment: 'Главный музыкальный пранк интернета с 2007 года.' }
               ]
             },
             {
-              title: 'Чёрный ящик и логика',
+              title: 'Чёрный ящик и смекалка',
               questions: [
-                { id: 'r3_t5_q1', value: 300, question: 'В чёрном ящике лежит предмет, который раньше был из гусиного пера, потом стал металлическим, а сегодня в нём крутится крошечный шарик. Что в ящике?', answer: 'Шариковая ручка', comment: 'Запатентована венгерским журналистом Ласло Биро.' },
+                { id: 'r3_t5_q1', value: 300, question: 'В чёрном ящике лежит предмет, который раньше был из гусиного пера, потом стал металлическим, а сегодня в нём часто крутится крошечный шарик диаметром меньше миллиметра. Что в ящике?', answer: 'Шариковая ручка', comment: 'Изобретена Ласло Биро.' },
                 { id: 'r3_t5_q2', value: 600, question: 'У отца Мэри есть пять дочерей: Чача, Чече, Чичи, Чочо. Как зовут пятую дочь?', answer: 'Мэри', comment: 'Классическая проверка внимательности!' },
                 { id: 'r3_t5_q3', value: 900, special: 'auction', question: 'В чёрном ящике лежит изобретение швейцарского инженера Жоржа де Местраля, на которое его в 1941 году вдохновил репейник, прилипший к шерсти его собаки. Что там?', answer: 'Застёжка-липучка (Velcro)', comment: 'Название Velcro образовано от слов velours (бархат) и crochet (крючок).' },
-                { id: 'r3_t5_q4', value: 1200, question: 'Что принадлежит лично вам, но другие люди пользуются этим гораздо чаще, чем вы сами?', answer: 'Ваше имя', comment: 'Логическая классика!' },
-                { id: 'r3_t5_q5', value: 1500, question: 'В чёрном ящике лежит предмет, который был изобретён в Китае около 2000 лет назад для гадания, а затем перевернул эпоху Великих географических открытий. Что это?', answer: 'Компас', comment: 'Первые китайские компасы делали в форме ложки из магнитного железняка.' }
+                { id: 'r3_t5_q4', value: 1200, question: 'Какое английское слово состоит из 5 букв, но если убрать из него 4 последние буквы, оно всё равно будет произноситься точно так же?', answer: 'Queue (очередь)', comment: 'Произносится как буква «Q»!' },
+                { id: 'r3_t5_q5', value: 1500, question: 'Что принадлежит лично вам, но другие люди пользуются этим гораздо чаще, чем вы сами?', answer: 'Ваше имя', comment: 'Отличный финальный вопрос на смекалку перед Финалом!' }
               ]
             }
           ]
@@ -1145,34 +1099,34 @@
       ],
       finalThemes: [
         {
-          id: 'fin_1', theme: 'Космос',
+          id: 'fin_1', theme: 'Космический Новый год',
           question: 'МКС совершает один полный оборот вокруг Земли примерно за 90 минут. Сколько раз экипаж МКС теоретически может встретить Новый год, пролетая над разными часовыми поясами в течение одних земных суток?',
           answer: '16 раз',
           comment: 'В сутках 1440 минут; 1440 / 90 = 16 витков вокруг Земли.'
         },
         {
-          id: 'fin_2', theme: 'Великие изобретения',
-          question: 'В 1886 году фармацевт Джон Пембертон в Атланте создал сироп от головной боли и усталости, который продавался в аптеках за 5 центов стакан. Под каким всемирно известным названием мы знаем этот напиток сегодня?',
-          answer: 'Кока-кола (Coca-Cola)',
-          comment: 'Название и легендарный шрифт логотипа придумал его бухгалтер Фрэнк Робинсон.'
+          id: 'fin_2', theme: 'Спортивная геометрия',
+          question: 'На какой стандартной высоте от пола (в метрах или футах) крепится баскетбольное кольцо во всех официальных матчах FIBA и NBA?',
+          answer: '3,05 метра (10 футов)',
+          comment: 'Высота не менялась с 1891 года — именно на такой высоте был балкон в спортзале Нейсмита.'
         },
         {
-          id: 'fin_3', theme: 'Крылатые цитаты',
-          question: 'Какую знаменитую фразу из двух слов, согласно легенде, произнёс Галилео Галилей, выходя из зала суда инквизиции, где его заставили отречься от учения о вращении Земли?',
-          answer: '«И всё-таки она вертится!» (Eppur si muove!)',
-          comment: 'Историки считают, что фраза — красивая легенда XVIII века, но она стала символом науки.'
+          id: 'fin_3', theme: 'Великий IT-миф',
+          question: 'Какое слово было самым первым сообщением, отправленным по сети ARPANET (прародителю интернета) в 1969 году — хотя система зависла после первых двух букв?',
+          answer: 'LOGIN (дошло только «LO»)',
+          comment: 'После перезагрузки слово «LOGIN» всё-таки удалось передать полностью.'
         },
         {
-          id: 'fin_4', theme: 'Чудеса географии',
-          question: 'Какая самая длинная горная цепь на суше протянулась вдоль всего западного побережья Южной Америки примерно на 9000 километров?',
-          answer: 'Анды',
-          comment: 'Самая высокая вершина Анд — Аконкагуа (6961 м).'
+          id: 'fin_4', theme: 'Кинорекорд',
+          question: 'Назовите единственный фильм в истории, который в 2004 году получил 11 премий «Оскар» из 11 номинаций (стопроцентный результат).',
+          answer: '«Властелин колец: Возвращение короля»',
+          comment: 'У «Титаника» и «Бен-Гура» тоже по 11 «Оскаров», но номинаций у них было больше.'
         },
         {
-          id: 'fin_5', theme: 'Праздники мира',
-          question: 'В Японии в новогоднюю ночь в буддийских храмах в большой колокол бьют ровно 108 раз. Почему именно столько ударов?',
-          answer: 'По числу человеческих пороков/страстей в буддизме',
-          comment: 'Считается, что с каждым ударом колокола уходит один порок.'
+          id: 'fin_5', theme: 'Зимняя физика',
+          question: 'Почему свежий снег скрипит под ногами именно в сильный мороз (ниже −5 °C), а при оттепели — почти нет?',
+          answer: 'Ломаются хрупкие кристаллики льда (снежинки)',
+          comment: 'При температуре около 0 °C снежинки подтаивают и скользят друг по другу без хруста.'
         }
       ]
     };
@@ -1196,6 +1150,21 @@
           ['E5',1],['D5',1],['D5',1],['E5',1],['D5',2],['G5',2]
         ]
       },
+      mario: {
+        tempo: 185, wave: 'square', gain: 0.13,
+        notes: [
+          ['E5',0.5],['E5',0.5],['R',0.5],['E5',0.5],['R',0.5],['C5',0.5],['E5',1],
+          ['G5',1],['R',1],['G4',1],['R',1],['C5',1.5],['G4',1.5],['E4',1.5]
+        ]
+      },
+      tetris: {
+        tempo: 148, wave: 'square', gain: 0.13,
+        notes: [
+          ['E5',1],['B4',0.5],['C5',0.5],['D5',1],['C5',0.5],['B4',0.5],
+          ['A4',1],['A4',0.5],['C5',0.5],['E5',1],['D5',0.5],['C5',0.5],
+          ['B4',1.5],['C5',0.5],['D5',1],['E5',1],['C5',1],['A4',1],['A4',1]
+        ]
+      },
       imperial: {
         tempo: 108, wave: 'sawtooth', gain: 0.11,
         notes: [
@@ -1203,28 +1172,11 @@
           ['E5',1],['E5',1],['E5',1],['F5',0.75],['C5',0.25],['Ab4',1],['F4',0.75],['C5',0.25],['A4',2]
         ]
       },
-      fur_elise: {
-        tempo: 138, wave: 'triangle', gain: 0.18,
+      seven_nation: {
+        tempo: 124, wave: 'sawtooth', gain: 0.16,
         notes: [
-          ['E5',0.5],['Eb5',0.5],['E5',0.5],['Eb5',0.5],['E5',0.5],['B4',0.5],['D5',0.5],['C5',0.5],['A4',1.5],['R',0.5],
-          ['C4',0.5],['E4',0.5],['A4',0.5],['B4',1.5],['R',0.5],['E4',0.5],['Ab4',0.5],['B4',0.5],['C5',1.5],['R',0.5],
-          ['E5',0.5],['Eb5',0.5],['E5',0.5],['Eb5',0.5],['E5',0.5],['B4',0.5],['D5',0.5],['C5',0.5],['A4',2]
-        ]
-      },
-      harry_potter: {
-        tempo: 132, wave: 'triangle', gain: 0.18,
-        notes: [
-          ['B4',1],['E5',1.5],['G5',0.5],['Gb5',1],['E5',2],['B5',1],['A5',3],['Gb5',3],
-          ['E5',1.5],['G5',0.5],['Gb5',1],['Eb5',2],['F5',1],['B4',3]
-        ]
-      },
-      mountain_king: {
-        tempo: 136, wave: 'square', gain: 0.13,
-        notes: [
-          ['A3',0.5],['B3',0.5],['C4',0.5],['D4',0.5],['E4',0.5],['C4',0.5],['E4',1],
-          ['Eb4',0.5],['B3',0.5],['Eb4',1],['D4',0.5],['Bb3',0.5],['D4',1],
-          ['A3',0.5],['B3',0.5],['C4',0.5],['D4',0.5],['E4',0.5],['C4',0.5],['E4',0.5],['A4',0.5],
-          ['G4',0.5],['E4',0.5],['C4',0.5],['E4',0.5],['G4',2]
+          ['E3',1.5],['E3',0.5],['G3',0.75],['E3',0.75],['D3',0.5],['C3',2],['B2',2],
+          ['E3',1.5],['E3',0.5],['G3',0.75],['E3',0.75],['D3',0.5],['C3',2],['B2',2]
         ]
       },
       yolochka: {
@@ -1250,13 +1202,12 @@
           ['A4',0.5],['C5',0.5],['D5',1],['D5',1],['D5',0.5],['E5',0.5],['F5',1],['F5',1]
         ]
       },
-      ode_to_joy: {
-        tempo: 132, wave: 'triangle', gain: 0.18,
+      megalovania: {
+        tempo: 122, wave: 'square', gain: 0.13,
         notes: [
-          ['E5',1],['E5',1],['F5',1],['G5',1],['G5',1],['F5',1],['E5',1],['D5',1],
-          ['C5',1],['C5',1],['D5',1],['E5',1],['E5',1.5],['D5',0.5],['D5',2],
-          ['E5',1],['E5',1],['F5',1],['G5',1],['G5',1],['F5',1],['E5',1],['D5',1],
-          ['C5',1],['C5',1],['D5',1],['E5',1],['D5',1.5],['C5',0.5],['C5',2]
+          ['D4',0.25],['D4',0.25],['D5',0.5],['A4',0.75],['Ab4',0.5],['G4',0.5],['F4',0.5],['D4',0.25],['F4',0.25],['G4',0.25],
+          ['C4',0.25],['C4',0.25],['D5',0.5],['A4',0.75],['Ab4',0.5],['G4',0.5],['F4',0.5],['D4',0.25],['F4',0.25],['G4',0.25],
+          ['B3',0.25],['B3',0.25],['D5',0.5],['A4',0.75],['Ab4',0.5],['G4',0.5],['F4',0.5],['D4',0.25],['F4',0.25],['G4',0.25]
         ]
       },
       rickroll: {
@@ -1599,7 +1550,7 @@
     /* ========================================================================
        4. STATE & LOCALSTORAGE
        ======================================================================== */
-    const STORAGE_KEY = 'ny_svoya_igra_universal_v3';
+    const STORAGE_KEY = 'ny_svoya_igra_v2';
     const deepClone = o => JSON.parse(JSON.stringify(o));
 
     let state = {
@@ -1941,7 +1892,6 @@
           <div class="timer-controls">
             <div class="timer-display" id="q-timer-display">${qTimeLeft}</div>
             <button class="btn btn-sm btn-primary" id="btn-timer-toggle" onclick="toggleQuestionTimer()" title="Старт/Пауза (Space)">▶ Старт</button>
-            <button class="btn btn-sm" onclick="addQuestionTime(10)" title="Добавить 10 сек">+10с</button>
             <button class="btn btn-sm" onclick="resetQuestionTimer()" title="Сброс">↺</button>
           </div>
         </div>
@@ -2071,14 +2021,12 @@
       if (badge) badge.classList.remove('visible');
     }
 
-    function addQuestionTime(sec) {
-      qTimeLeft += sec;
-      const disp = document.getElementById('q-timer-display');
-      if (disp) {
-        disp.textContent = qTimeLeft;
-        if (qTimeLeft > 10) disp.classList.remove('amber', 'urgent');
-      }
-      AudioEngine.playSfx('click');
+    function revealAnswer() {
+      if (!activeQuestionCtx) return;
+      activeQuestionCtx.answerRevealed = true;
+      const box = document.getElementById('q-answer-box');
+      if (box) box.classList.add('revealed');
+      clearInterval(qTimerInterval); qTimerRunning = false;
     }
 
     function judgePlayer(pid, isCorrect) {
@@ -2202,13 +2150,13 @@
         `;
       } else if (finalState.step === 2) {
         const fq = finalState.chosenTheme;
-        finalState.timer = 60;
+        finalState.timer = 30;
         wrap.innerHTML = `
           <div class="lobby-badge">Финальный вопрос • ${escapeHtml(fq.theme)}</div>
           <div class="q-text">${escapeHtml(fq.question)}</div>
           <div style="display:flex; justify-content:center; align-items:center; gap:10px;">
-            <div class="timer-display" id="final-timer">60</div>
-            <button class="btn btn-primary" onclick="startFinalTimer()">▶ Запустить 60 сек</button>
+            <div class="timer-display" id="final-timer">30</div>
+            <button class="btn btn-primary" onclick="startFinalTimer()">▶ Запустить 30 сек</button>
           </div>
           <div><button class="btn btn-gold" style="padding:12px 28px;" onclick="nextFinalStep(3)">👁 Показать ответ и выставить баллы</button></div>
         `;
@@ -2266,7 +2214,7 @@
       finalState.interval = setInterval(() => {
         finalState.timer--;
         if (disp) disp.textContent = finalState.timer;
-        if (finalState.timer === 30) AudioEngine.playSfx('timerHalf');
+        if (finalState.timer === 15) AudioEngine.playSfx('timerHalf');
         else if (finalState.timer === 10) { if (disp) disp.classList.add('amber'); AudioEngine.playSfx('timerWarn10'); }
         else if (finalState.timer <= 5 && finalState.timer > 0) { if (disp) disp.classList.add('urgent'); AudioEngine.playSfx('timerUrgent', finalState.timer); }
         else if (finalState.timer > 0) AudioEngine.playSfx('timerTick', finalState.timer);
@@ -2529,12 +2477,6 @@
 
         if (e.code === 'Space' && qOpen) { e.preventDefault(); toggleQuestionTimer(); }
         else if (e.code === 'Enter' && qOpen) { e.preventDefault(); revealAnswer(); }
-        else if (e.code === 'ArrowRight' && qOpen && activeQuestionCtx && activeQuestionCtx.carouselIndex >= 0) {
-          e.preventDefault(); startAdminCarousel(activeQuestionCtx.carouselIndex + 1);
-        }
-        else if (e.code === 'ArrowLeft' && qOpen && activeQuestionCtx && activeQuestionCtx.carouselIndex >= 0) {
-          e.preventDefault(); startAdminCarousel(activeQuestionCtx.carouselIndex - 1);
-        }
         else if (e.key.toLowerCase() === 'm' || e.key.toLowerCase() === 'ь') { toggleLoFi(); }
         else if ((e.key.toLowerCase() === 'a' || e.key.toLowerCase() === 'ф') && !qOpen) {
           const adm = document.getElementById('modal-admin');
